@@ -1,29 +1,79 @@
 # Aditi Agarwal | Portfolio
 
-React + Vite personal portfolio.
+A personal portfolio website built using **React and Vite**, showcasing my skills, projects, education, and experience in frontend development.
 
-## Run locally
+## 🌐 Live Portfolio
+
+**[View My Portfolio](https://adagarwal24.github.io/aditi-portfolio/)**
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+## ✨ Features
+
+- Responsive portfolio design
+- Light and dark mode
+- Animated user interface
+- Featured projects with live demos
+- Resume download
+- Contact and social profile links
+
+## 🚀 Run Locally
+
 1. Install Node.js (LTS).
-2. Run `npm install` in this folder.
-3. Run `npm run dev` and open the local Vite URL.
+2. Clone this repository.
+3. Open the project folder in your terminal.
+4. Install dependencies:
 
-## Production build
-Run `npm run build`; output is in `dist/`.
+   ```bash
+   npm install
+   ```
 
-## Before publishing
-- Add individual GitHub repository links to project cards when available.
-- Verify the deployed resume download and project demo URLs.
-- Deploy to Vercel or Netlify.
+5. Start the development server:
 
-Contact: aditiiagarwal024@gmail.com
-GitHub: https://github.com/AdAgarwal24
-LinkedIn: https://www.linkedin.com/in/aditi-agarwal-4214062a5/
-Resume: `src/assets/Aditi-Agarwal-Resume.pdf` (Frontend resume)
+   ```bash
+   npm run dev
+   ```
 
-## Featured group project: CareerLens
+6. Open the local Vite URL in your browser.
 
-- **Live demo:** https://career-lens-pearl.vercel.app/
-- **GitHub repository:** https://github.com/MohammadZaid330/CareerLens
-- **My contribution:** Frontend development as part of a group project.
+## 📦 Production Build
 
-CareerLens is an AI-powered career guidance platform featuring resume analysis, ATS scoring, skill-gap insights, and personalized career roadmaps.
+Run the following command:
+
+```bash
+npm run build
+```
+
+The production-ready files will be generated in the `dist/` folder.
+
+## 💻 Featured Projects
+
+### CareerLens | Group Project
+
+An AI-powered career guidance platform featuring resume analysis, ATS scoring, skill-gap insights, and personalized career roadmaps.
+
+- **Live Demo:** [CareerLens](https://career-lens-pearl.vercel.app/)
+- **GitHub:** [CareerLens Repository](https://github.com/MohammadZaid330/CareerLens)
+- **My Contribution:** Frontend development as part of a group project.
+
+## 📄 Resume
+
+My frontend development resume is available on my portfolio website.
+
+## 📬 Connect With Me
+
+- **Email:** [aditiiagarwal024@gmail.com](mailto:aditiiagarwal024@gmail.com)
+- **GitHub:** [AdAgarwal24](https://github.com/AdAgarwal24)
+- **LinkedIn:** [Aditi Agarwal](https://www.linkedin.com/in/aditi-agarwal-4214062a5/)
+
+---
+
+⭐ If you like my portfolio, feel free to explore my projects!
+
+**Portfolio:** https://adagarwal24.github.io/aditi-portfolio/
